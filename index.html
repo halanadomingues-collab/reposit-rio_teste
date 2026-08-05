@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabores da Cozinha - Blog de Culinária</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sabores da Cozinha</h1>
+    <p>Receitas fáceis e deliciosas para o dia a dia</p>
+  </header>
+
+  <main class="container">
+    <article class="receita-card">
+      <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80" alt="Panquecas doces com frutas" class="receita-img">
+      
+      <div class="receita-conteudo">
+        <span class="tag">Café da Manhã</span>
+        <h2>Panquecas Americanas Fofinhas</h2>
+        <p class="descricao">Uma receita clássica, rápida e perfeita para começar o dia com muito sabor.</p>
+        
+        <h3>Ingredientes:</h3>
+        <ul>
+          <li>1 xícara de farinha de trigo</li>
+          <li>2 colheres de sopa de açúcar</li>
+          <li>1 colher de sopa de fermento em pó</li>
+          <li>1 xícara de leite</li>
+          <li>1 ovo</li>
+          <li>2 colheres de sopa de manteiga derretida</li>
+        </ul>
+
+        <button id="btn-curtir" onclick="curtirReceita()">
+          ❤️ Curtir (<span id="contador-curtidas">0</span>)
+        </button>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sabores da Cozinha - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
